@@ -5,7 +5,7 @@
   "main": "src/index.js",
   "dependencies": {
     "dotenv": "^8.2.0",
-    "mongoose": "^5.9.3",
+    "mongoose": "^9.13.4",
     "slimbot": "^4.6.0",
     "telegraf": "^3.36.0"
   },
